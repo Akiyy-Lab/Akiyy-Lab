@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 90" width="80" height="90" fill="none">
+  <title>Class notes</title>
+  <defs>
+    <path id="star" d="M0-9Q1-1 8 0 1 1 0 9-1 1-8 0-1-1 0-9Z"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-7 36 40)" stroke="#4b4576" stroke-width="4.5">
+      <rect x="12" y="12" width="46" height="57" rx="7" fill="#c2a5ef"/>
+      <rect x="16" y="12" width="44" height="52" rx="6" fill="#fff7ed"/>
+      <path d="M11 24h11M11 37h11M11 50h11"/>
+      <path d="M32 27h17M32 37h10m-10 10h8" stroke="#9b88ce" stroke-width="4"/>
+    </g>
+    <path d="m49 47 18-21q4-4 8 0 3 3 1 7L57 54 45 58Z" fill="#ffce78" stroke="#4b4576" stroke-width="4.3"/>
+    <path d="m49 47 8 7m5-22 8 7" stroke="#4b4576" stroke-width="4"/>
+    <use href="#star" fill="#f4b150" transform="translate(66 12)"/>
+    <use href="#star" fill="#48c4b8" transform="translate(72 63) scale(.75)"/>
+  </g>
+</svg>

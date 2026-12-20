@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 90" width="80" height="90" fill="none">
+  <title>Gamepad</title>
+  <defs>
+    <path id="star" d="M0-9Q1-1 8 0 1 1 0 9-1 1-8 0-1-1 0-9Z"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(7 40 44)" stroke="#494373" stroke-width="4.5">
+      <path d="M40 30q-1-13 10-15c11-2 10 6 18 3" stroke="#8583cc"/>
+      <path d="M9 39c1-14 12-20 24-15q7 3 14 0c13-5 23 2 25 15l3 18c1 12-10 18-19 8L47 55H32L22 65C14 74 3 68 5 56Z" fill="#a0eadf"/>
+      <path d="m20 42h13m-6.5-6.5v13" stroke-width="6"/>
+      <circle cx="53" cy="45" r="4.4" fill="#ffd180" stroke-width="3.5"/>
+      <circle cx="62" cy="35" r="4.4" fill="#ff928c" stroke-width="3.5"/>
+      <path d="M13 48 12 56" stroke="#fff8eb" stroke-width="4"/>
+    </g>
+    <use href="#star" fill="#f5b353" transform="translate(15 14) scale(1.06)"/>
+    <use href="#star" fill="#ab9ae5" transform="translate(41 67) scale(.84)"/>
+  </g>
+</svg>

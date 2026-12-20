@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 84" width="280" height="84" fill="none">
+  <title>Night shift</title>
+  <defs>
+    <path id="glint" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 62h39m26 0h37m17 0h40m-87 10h22m28 0h11" stroke="#a5a3ec" stroke-width="4"/>
+    <path d="M62 13a21 21 0 1 0 23 28A23 23 0 0 1 62 13Z" fill="#ffce75" stroke="#d58a51" stroke-width="3.5"/>
+    <use href="#glint" transform="translate(21 36) scale(.72)" fill="#8a95e3"/>
+    <use href="#glint" transform="translate(93 18) scale(.63)" fill="#50bcbd"/>
+    <use href="#glint" transform="translate(123 40)" fill="#efb052"/>
+    <use href="#glint" transform="translate(254 17) scale(.9)" fill="#b29af1"/>
+    <g stroke="#33335d" stroke-width="4.5">
+      <path d="M187 57c1-36 74-50 80 6H162" fill="#f4f0ff"/>
+      <path d="M220 54q7-21 24-20l-4 19q15-1 23-12-6 24-27 25" fill="#48c3b6"/>
+      <path d="M153 54q-1-10 4-16l1-25q0-6 7-3l16 13q12-2 24 2l18-9q6-3 5 5l-4 26q3 17-27 18h-28q-16 0-16-11Z" fill="#fffbf5"/>
+      <path d="m164 33 1-14 10 9m35 2 11-5-3 13" fill="#ffabac" stroke="none"/>
+      <path d="M167 43q4 5 10 1m22 2q4 5 10 1m-26 5q2 5 5 0 3 6 7 1"/>
+      <path d="M144 66h131" stroke="#8e91df"/>
+      <path d="M150 67a10 9 0 0 1 20-1q-1 12-12 9-8-1-8-8zm53 1a11 9 0 0 1 22-2q-1 12-13 10-8 0-9-8Z" fill="#fffbf5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="86" viewBox="0 0 1080 86" fill="none">
+  <title>Return flight to the radio station</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .plane { animation: glide 4.5s ease-in-out both }
+      .trail { animation: drift 4.5s ease-out both }
+      .beacon { animation: pulse 2.2s ease-in-out 2 }
+      @keyframes glide {
+        0% { transform: translate(17px, 9px) }
+        55% { transform: translate(-4px, -3px) }
+        100% { transform: none }
+      }
+      @keyframes drift { from { stroke-dashoffset: 42 } to { stroke-dashoffset: 0 } }
+      @keyframes pulse { 0%,100% { opacity: .18 } 50% { opacity: .65 } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sea">
+      <stop stop-color="#878bd9" stop-opacity="0"/>
+      <stop offset=".15" stop-color="#878bd9"/>
+      <stop offset=".82" stop-color="#b995e1"/>
+      <stop offset="1" stop-color="#b995e1" stop-opacity="0"/>
+    </linearGradient>
+    <path id="glint" d="M0-9Q1-1 8 0 1 1 0 9-1 1-8 0-1-1 0-9"/>
+  </defs>
+  <g stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 62c84 3 145-3 205-1s114 7 213 2 187-1 240 2 106-4 180-4 160 7 242 1" stroke="url(#sea)" opacity=".78"/>
+    <path d="M131 69h18m7 0h49m16 0h48m-93 6h21m39 0h9m529-5h47m34 4h62m21-5h22" stroke="#9495db" opacity=".65"/>
+    <path d="M177 11a22 22 0 1 0 25 27 24 24 0 0 1-25-27Z" fill="#ffdc90" stroke="#da9e59"/>
+    <path d="M310 31h-29q-8-17-23-5-5 5-6 11h-22m-6 8h55" stroke="#a098de"/>
+    <path class="trail" d="M724 40c-46-24-101 21-139 8-45-15-3-56 15-29 14 20-27 44-83 26l-52-17" stroke="#a18bda" stroke-dasharray="5 9"/>
+    <g class="plane" stroke="#6969bc">
+      <path d="M466 21l-67-11 34 43 10-17 14 5-3-12z" fill="#fff9ed"/>
+      <path d="M454 29l-55-19 44 26 14 5z" fill="#c5b6fd"/>
+      <path d="M443 36l-10 17"/>
+    </g>
+    <g stroke="#686fb7">
+      <path d="M798 62q48-32 105-12l38 12Z" fill="#9996d8"/>
+      <path d="M829 48l9-16 8 14m-11-12-10-12" fill="#efe9ff"/>
+      <path d="M819 35q13 13 26-16Z" fill="#e9eaff"/>
+      <path d="M886 50l5-36 5 37m-9-12h7"/>
+      <path d="M852 36h26v13h-26z" fill="#ffe4af"/>
+      <path d="M847 36l6-6h22l7 6z" fill="#f29a91"/>
+    </g>
+    <path d="M863 42v5m7-5v5" stroke="#a26a6d" stroke-width="3"/>
+    <circle class="beacon" cx="891" cy="13" r="10" fill="#ff8185" opacity=".18"/>
+    <circle cx="891" cy="13" r="4" fill="#f2757d"/>
+  </g>
+  <use href="#glint" transform="translate(113 33) scale(.85)" fill="#8a95e3"/>
+  <use href="#glint" transform="translate(216 17) scale(.64)" fill="#eeb956"/>
+  <use href="#glint" transform="translate(337 43)" fill="#54bcb9"/>
+  <use href="#glint" transform="translate(532 18) scale(.75)" fill="#eaaa59"/>
+  <use href="#glint" transform="translate(767 20)" fill="#a687de"/>
+  <use href="#glint" transform="translate(956 39) scale(.83)" fill="#eeb956"/>
+</svg>

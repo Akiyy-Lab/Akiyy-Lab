@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 90" width="80" height="90" fill="none">
+  <title>Listen for the bite</title>
+  <defs>
+    <path id="star" d="M0-9Q1-1 8 0 1 1 0 9-1 1-8 0-1-1 0-9Z"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 53c16-9 45-6 58 4s-27 18-50 8C3 60 4 56 9 53Z" fill="#a2eeee" stroke="#57578f" stroke-width="4"/>
+    <path d="M14 54q14-8 28-3t20 7m-42 0q12 6 24 4" stroke="#fffaf2" stroke-width="3.5"/>
+    <path d="M32 48 54 13" stroke="#4d447b" stroke-width="6"/>
+    <circle cx="55" cy="12" r="6" fill="#ff8d85" stroke="#4d447b" stroke-width="4"/>
+    <g transform="rotate(33 38 39)" stroke="#4d447b">
+      <path d="M38 20c14 0 17 22 13 31q-13 8-26 0c-4-9-1-31 13-31Z" fill="#fff9ef" stroke-width="4.5"/>
+      <path d="M38 20c9 0 13 10 14 17H24q1-17 14-17Z" fill="#ff9184" stroke-width="4.5"/>
+      <path d="M31 31q1-4 4-5" stroke="#fff9ef" stroke-width="3.8"/>
+    </g>
+    <path d="m13 31 2 4m-5 7 4 1m50-3 5-2" stroke="#70caca" stroke-width="4.5"/>
+    <use href="#star" fill="#f3ad4f" transform="translate(21 16) scale(1.12)"/>
+    <use href="#star" fill="#b29cf4" transform="translate(70 24) scale(.73)"/>
+  </g>
+</svg>

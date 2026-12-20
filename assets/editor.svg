@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 90" width="80" height="90" fill="none">
+  <title>Code window</title>
+  <defs>
+    <path id="star" d="M0-9Q1-1 8 0 1 1 0 9-1 1-8 0-1-1 0-9Z"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-7 39 41)" stroke="#464275" stroke-width="4.5">
+      <rect x="9" y="18" width="58" height="46" rx="8" fill="#d2bdfd"/>
+      <path d="M9 31h58v25q0 8-8 8H17q-8 0-8-8Z" fill="#6463a7"/>
+      <path d="m26 42-7 6 7 5m25-11 7 6-7 5M42 39l-7 17" stroke="#fff8eb" stroke-width="4.7"/>
+      <path d="M18 25h.5m8 0h.5" stroke-width="4.8"/>
+    </g>
+    <use href="#star" stroke="#504674" stroke-width="2.3" fill="#ffcf72" transform="translate(61 18) scale(1.65)"/>
+    <use href="#star" fill="#41bfb5" transform="translate(19 10) scale(.8)"/>
+    <path d="M57 69h13" stroke="#c7b5fb" stroke-width="4.5"/>
+  </g>
+</svg>

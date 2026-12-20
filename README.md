@@ -1,85 +1,65 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/midnight-small.webp">
+    <img src="./assets/midnight.webp" width="100%" alt="Akiyy-Lab · 海湾入夜，一架纸飞机落在键盘旁，白猫正趴在台灯下睡觉">
+  </picture>
+</p>
 
-  <!-- 打字动画（Typing SVG） -->
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Akiyy-Lab)](https://git.io/typing-svg)
-
-  <h1>👋 Hi, I'm <strong>Akiyy-Lab</strong></h1>
-  
-  <p>
-    <strong>AKiyy-Lab的个人空间</strong><br>
-    代码不止，探索不息 ✨
-  </p>
-
-  <!-- 访客计数器 + 一些状态徽章 -->
-  <img src="https://komarev.com/ghpvc/?username=Akiyy-Lab&label=Profile%20Views&color=00FF9F&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square" alt="Status" />
-  <img src="https://img.shields.io/github/followers/Akiyy-Lab?label=Followers&style=flat-square&color=00FF9F" alt="Followers" />
-
-</div>
-
----
-
-### 🌟 关于我 / About Me
-- 🔭 当前在探索/专注于：**（AI 应用开发、Web 开发、开源工具、机器学习等）**
-- 🌱 正在学习：**（Python, Next.js, Rust 等）**
-- 👯 欢迎合作：开源项目、学习交流、技术讨论
-- 💬 问我关于：**（AI 应用开发）**
-- 📫 如何联系我：akiyy@foxmail.com
-- ⚡ Tips: 在深夜联系我大概率秒回哦
-
----
-
-### 🛠️ 技术栈 / Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
----
-
-### 🚀 精选项目 / Featured Projects
-
-- **[nonebot-plugin-cs2bridge](https://github.com/Akiyy-dev/nonebot-plugin-cs2bridge)** — CS2 服务器与 QQ 群桥接插件（事件推送、玩家查询、状态轮询）
-- ...
-
----
-
-### 📊 GitHub 统计 / GitHub Stats
-
-<!-- GitHub Stats 主卡片（推荐 radical 主题） -->
-![Akiyy-Lab's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akiyy-dev&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)
-
-<!-- Top Languages -->
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akiyy-dev&layout=compact&theme=radical&hide_border=true)
-
-<!-- Streak Stats（连续打卡） -->
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Akiyy-Lab&theme=radical&hide_border=true)
-
----
-
-### 📅 贡献活动 / Contribution Activity
+<p align="center">
+  嗨，我是 <strong>Akiyy</strong>。平时写点开源小工具，偶尔去 VRChat 钓鱼。<br>
+  <a href="https://github.com/Akiyy-dev">Akiyy 工作室</a> ·
+  <a href="https://t.me/AkiyyDev">Telegram</a> ·
+  <a href="https://x.com/AkiyyDev">X</a> ·
+  <a href="./README.en.md">English</a>
+</p>
 
 <picture>
-  <!-- 深色模式 -->
-  <source 
-    media="(prefers-color-scheme: dark)" 
-    srcset="https://github-readme-stats.vercel.app/api?username=Akiyy-Lab&theme=radical&hide_border=true&include_all_commits=true&show_icons=true&hide_title=true&hide=prs,issues,contribs&custom_title=Contribution%20Activity" />
-  
-  <!-- 浅色模式 -->
-  <source 
-    media="(prefers-color-scheme: light)" 
-    srcset="https://github-readme-stats.vercel.app/api?username=Akiyy-Lab&theme=default&hide_border=true&include_all_commits=true&show_icons=true&hide_title=true&hide=prs,issues,contribs&custom_title=Contribution%20Activity" />
-  
-  <img 
-    alt="Akiyy-Lab's Contribution Activity" 
-    src="https://github-readme-stats.vercel.app/api?username=Akiyy-Lab&theme=radical&hide_border=true&include_all_commits=true&show_icons=true&hide_title=true&hide=prs,issues,contribs" />
+  <source media="(min-width: 1024px), (min-width: 640px) and (max-width: 767px)" srcset="./assets/dream.webp">
+  <img align="right" src="./assets/drowsy.svg" width="32%" alt="">
 </picture>
 
----
+## 折腾笔记
 
-<div align="center">
+<p>
+  <a href="https://github.com/Akiyy-dev/VRCAT"><img align="absmiddle" width="26" src="./assets/bite.svg" alt="VRCAT"></a>&nbsp; <strong>手机能听出鱼咬钩吗？</strong><br>
+  在 VRChat 的 PokoPoko Farm 里，我抛出第一竿。<a href="https://github.com/Akiyy-dev/VRCAT">VRCAT</a> 在安卓手机上识别咬钩声，再用 OSC 发出收竿指令。
+</p>
 
-  <p>Thanks for visiting my lab! ✨</p>
-  <p>「代码不止，探索不息」</p>
+<p>
+  <a href="https://github.com/Akiyy-dev/vscode-presence-bridge"><img align="absmiddle" width="26" src="./assets/editor.svg" alt="VS Code Presence"></a>&nbsp; <strong>最近在 Steam 上玩什么？</strong><br>
+  VS Code。我写的<a href="https://github.com/Akiyy-dev/vscode-presence-bridge">扩展</a>和<a href="https://github.com/Akiyy-dev/vscode-presence">客户端</a>能让好友看到我在改 <code>README.md</code>。
+</p>
 
-</div>
+<p>
+  <a href="https://github.com/Akiyy-dev/nonebot-plugin-cs2bridge"><img align="absmiddle" width="26" src="./assets/lobby.svg" alt="CS2 Bridge"></a>&nbsp; <strong>队友到齐了没？</strong><br>
+  在 QQ 群里敲下 <code>!players</code>，<a href="https://github.com/Akiyy-dev/nonebot-plugin-cs2bridge">CS2&nbsp;Bridge</a> 就会列出在线玩家。
+</p>
+
+<p>
+  <a href="https://github.com/Akiyy-dev/spxd-JW"><img align="absmiddle" width="26" src="./assets/notebook.svg" alt="班级空间"></a>&nbsp; <strong>明天第一节什么课？</strong><br>
+  我做了个<a href="https://github.com/Akiyy-dev/spxd-JW">班级空间</a>，查课表、作业和值日安排，不用再翻群聊找截图。
+</p>
+
+<details>
+<summary><strong>展开桌上的纸飞机</strong></summary>
+<br>
+
+<p align="center">
+  <img src="./assets/letter.webp" width="100%" alt="白猫在通信站放飞纸飞机。它飞过夕阳下的海湾，夜里落在熟睡的猫爪边。">
+</p>
+
+<p align="center">
+  纸飞机上只写了一句话。<br>
+  <strong>你最近在折腾什么？</strong> · <a href="mailto:akiyy@foxmail.com">给我回信</a>
+</p>
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/Akiyy-dev"><img src="./assets/return.svg" width="100%" alt="飞回 Akiyy 工作室"></a>
+</p>
+
+<p align="center">
+  深夜给我发消息，说不定会秒回。<br>
+  <a href="mailto:akiyy@foxmail.com">akiyy@foxmail.com</a> · <a href="https://github.com/Akiyy-dev">回到工作室&nbsp;→</a>
+</p>
