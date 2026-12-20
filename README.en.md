@@ -14,7 +14,7 @@
 </p>
 
 <picture>
-  <source media="(min-width: 1024px), (min-width: 640px) and (max-width: 767px)" srcset="./assets/dream.webp">
+  <source media="(min-width: 512px)" srcset="./assets/dream.webp">
   <img align="right" src="./assets/drowsy.svg" width="32%" alt="">
 </picture>
 
